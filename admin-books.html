@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Books | Ink &amp; Paper</title>
+<!-- Memuat CSS Bootstrap 5 -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<!-- Memuat CSS buatan sendiri -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="adm">
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark site-nav"><div class="container"><a class="navbar-brand" href="index.html"><img src="images/Gemini_Generated_Image_h2kmlfh2kmlfh2km.jpg" alt="Ink & Paper logo" class="logo">Ink &amp; Paper <span class="tag">Admin</span></a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuUtama"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="menuUtama"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="admin-dashboard.html">Dashboard</a></li><li class="nav-item"><a class="nav-link active" href="admin-books.html">Books</a></li><li class="nav-item"><a class="nav-link" href="admin-loans.html">Loans</a></li><li class="nav-item"><a class="nav-link" href="admin-reports.html">Reports</a></li><li class="nav-item"><a class="nav-link" href="admin-users.html">Users</a></li><li class="nav-item"><a class="nav-link" href="index.html">Back to Library</a></li></ul></div></div></nav>
+<main class="container my-5"><h1 class="mb-4">Manage Books</h1><!-- Form tambah buku --><div class="box"><h4 class="serif">Add a new book</h4><label for="bJudul">Title</label><input class="field" id="bJudul" type="text"><label for="bPenulis">Author</label><input class="field" id="bPenulis" type="text"><label for="bGenre">Genre</label><select class="field" id="bGenre"><option value="fiction">Fiction</option><option value="fantasy">Fantasy</option><option value="literature">Literature &amp; Classics</option><option value="children">Children's Books</option><option value="selfdev">Self-Development</option><option value="history">History</option></select><button type="button" class="btn-w" onclick="tambahBuku()">Add Book</button></div><!-- Tabel buku (diisi JavaScript) --><div id="tabelBuku"></div></main>
+<!-- Footer: alamat, jam buka, kontak -->
+<footer class="foot"><div class="container text-center">&copy; 2026 Ink &amp; Paper Admin. Demo data only.</div></footer>
+<!-- JavaScript Bootstrap: untuk tombol hamburger, dropdown, dan alert -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Data buku dan akun (array) -->
+<script src="js/data.js"></script>
+<!-- Fungsi halaman ini -->
+<script src="js/admin.js"></script>
+</body>
+</html>
